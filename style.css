@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body.bg {
+  background: #1e252b;
+  color: #ccc;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left {
+  flex: 1;
+  padding: 100px;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Text */
+h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.quiz-text {
+  font-size: 60px;
+  color: white;
+}
+
+/* Buttons */
+.btn {
+  background: #ccc;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+}
+
+.small {
+  padding: 10px 20px;
+}
+
+/* Login box */
+.login-box {
+  width: 300px;
+  margin: 100px auto;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  text-align: center;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 20px;
+  border: none;
+}
+
+/* Center content */
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* Title */
+.title {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+/* Footer */
+footer {
+  position: absolute;
+  bottom: 20px;
+  font-size: 12px;
+}
+/* Base Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; text-decoration: none; }
+
+/* Backgrounds */
+.bg-dark { background-color: #212429; color: #888; height: 100vh; }
+.bg-landing { 
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+    url('https://images.unsplash.com/photo-1507413245164-6160d8298b31?q=80&w=2000'); 
+    background-size: cover; background-position: center; height: 100vh; color: white;
+}
+
+/* Flex Helpers */
+.flex-center { display: flex; flex-direction: column; justify-content: center; align-items: center; }
+
+/* Landing Page */
+.landing-content { position: absolute; left: 10%; top: 30%; }
+.landing-content h1 { font-size: 3rem; color: #999; font-weight: normal; margin-bottom: 50px; }
+.btn-pill { background: #c4c4c4; color: #444; padding: 15px 45px; border-radius: 50px; font-size: 1.2rem; display: inline-block; }
+.quiz-logo-big { position: absolute; right: 10%; top: 40%; font-size: 10rem; font-weight: bold; }
+
+/* Auth Cards */
+.auth-container { display: flex; justify-content: center; align-items: center; height: 100vh; }
+.auth-card { background: #32353b; width: 420px; padding: 60px 40px; border-radius: 60px; text-align: center; border: 1px solid #444; }
+.auth-card h2 { color: #888; margin-bottom: 40px; font-size: 2.2rem; font-weight: normal; }
+.auth-card input { width: 100%; padding: 15px; margin-bottom: 25px; border-radius: 12px; border: none; background: #9fa1a4; text-align: center; color: #333; }
+.btn-auth-submit { background: #9fa1a4; color: #333; padding: 10px 45px; border-radius: 15px; display: inline-block; margin-top: 10px; }
+.auth-switch { margin-top: 30px; color: #777; }
+.auth-switch a { text-decoration: underline; color: #777; }
+
+/* Generator Content */
+.title-main { font-size: 3.5rem; letter-spacing: 3px; color: #777; font-weight: normal; }
+.btn-outline-large { border: 1px solid #777; color: #777; padding: 18px 60px; border-radius: 40px; margin-top: 50px; font-size: 1.6rem; }
+.footer-copy { position: absolute; bottom: 30px; font-size: 0.8rem; color: #555; }
+
+/* Panels and Lines */
+.panel-container { display: flex; justify-content: center; align-items: center; height: 100vh; }
+.gray-panel { background: #c4c4c4; width: 75%; height: 70%; border-radius: 50px; padding: 60px; display: flex; flex-direction: column; justify-content: center; }
+.glass { background: rgba(196, 196, 196, 0.85); backdrop-filter: blur(10px); }
+.input-line-white { background: white; height: 50px; width: 100%; border-radius: 25px; margin-bottom: 30px; }
+
+/* Nav Buttons */
+.btn-nav { background: #c4c4c4; color: #444; padding: 12px 35px; border-radius: 15px; position: absolute; font-size: 1.1rem; }
+.top-left { top: 40px; left: 60px; }
+.bottom-right { bottom: 40px; right: 60px; }
+.top-right-small { top: 20px; right: 30px; border-radius: 12px; padding: 8px 25px; }
+
+/* Dotted Content */
+.dotted-content p { color: #555; font-size: 2rem; line-height: 1.5; margin-bottom: 10px; }
